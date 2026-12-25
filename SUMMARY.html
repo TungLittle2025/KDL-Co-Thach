@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Cổ Thạch: tóm tắt dự án website</title>
+<style>
+:root{--nen:#eef1ee;--giay:#fbfcfa;--muc:#1d2b2c;--phu:#53635f;--vien:#cdd6d0;--reu:#3f6b2f;--bien:#1f6478;--dat:#8a5a35;--vang:#c99a2e;--tim:#6f5377}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--nen);color:var(--muc);font:17px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif}
+.khung{max-width:1040px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;background:var(--giay);border-bottom:1px solid var(--vien);z-index:2}
+nav .khung{display:flex;gap:22px;overflow-x:auto;white-space:nowrap}
+nav a{padding:13px 0;color:var(--muc);text-decoration:none;font-size:15px}
+nav a:hover{color:var(--bien);text-decoration:underline;text-underline-offset:5px}
+a{color:var(--bien)}
+a:focus-visible{outline:3px solid var(--vang);outline-offset:2px}
+header{padding:52px 0 0}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.12;margin:0 0 14px;font-weight:700;letter-spacing:-.02em;text-wrap:balance}
+header p{max-width:62ch;margin:0;color:var(--phu);font-size:19px}
+.hinh{overflow-x:auto;margin-top:26px}
+.hinh svg{display:block;width:100%;min-width:680px;height:auto}
+section{padding:46px 0 0}
+h2{font-size:28px;line-height:1.25;margin:0 0 8px;letter-spacing:-.01em}
+h3{font-size:19px;margin:0 0 4px}
+.dan{color:var(--phu);max-width:65ch;margin:0 0 20px}
+.bang{overflow-x:auto;background:var(--giay);border:1px solid var(--vien);border-radius:6px}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:16px}
+th,td{text-align:left;vertical-align:top;padding:12px 16px;border-top:1px solid var(--vien)}
+thead th{border-top:0;color:var(--phu);font-weight:600;font-size:15px}
+tbody th{font-weight:600}
+.diem{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:26px 36px}
+.diem>div{border-top:5px solid var(--mau);padding-top:12px}
+.diem p{margin:0}
+ol.buoc{list-style:none;margin:0;padding:0;counter-reset:b}
+ol.buoc li{counter-increment:b;display:grid;grid-template-columns:44px 1fr;padding:14px 0;border-top:1px solid var(--vien)}
+ol.buoc li::before{content:counter(b);font-size:22px;font-weight:700;color:var(--bien);line-height:1.3}
+ul.hoi{margin:0;padding:0;list-style:none;columns:2 320px;column-gap:36px}
+ul.hoi li{break-inside:avoid;padding:9px 0 9px 28px;position:relative}
+ul.hoi li::before{content:"";position:absolute;left:0;top:15px;width:14px;height:14px;border:2px solid var(--dat);border-radius:3px}
+.chuy{background:#e3ecd9;border-radius:6px;padding:18px 22px;margin:24px 0 0;max-width:75ch}
+pre{background:#1d2b2c;color:#eaf0ea;padding:18px 20px;border-radius:6px;overflow-x:auto;font:15px/1.6 Consolas,Menlo,monospace;margin:0}
+code{font-family:Consolas,Menlo,monospace;font-size:.93em}
+footer{margin-top:56px;padding:22px 0 40px;border-top:1px solid var(--vien);color:var(--phu);font-size:15px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{nav{display:none}body{background:#fff}}
+</style>
+</head>
+<body>
+<nav aria-label="Mục lục"><div class="khung">
+<a href="#hientrang">Hiện trạng</a><a href="#diem">Điểm tham quan</a><a href="#mauthuan">Cần kiểm chứng</a><a href="#hoi">Cần bạn bổ sung</a><a href="#web">Website</a><a href="#lotrinh">Lộ trình</a><a href="#git">Git</a>
+</div></nav>
+
+<header><div class="khung">
+<h1>Cổ Thạch, nơi chùa nằm trong đá và đá nằm cạnh biển</h1>
+<p>Bản tóm tắt dự án website tĩnh giới thiệu Khu du lịch Cổ Thạch, xã Liên Hương, tỉnh Lâm Đồng (trước đây là Bình Thạnh, Tuy Phong, Bình Thuận). Chi tiết và nguồn nằm trong <a href="KNOWLEDGE_BASE.md">KNOWLEDGE_BASE.md</a>.</p>
+</div>
+<div class="khung hinh">
+<svg viewBox="0 0 1000 330" role="img" aria-label="Mặt cắt minh họa: đồi đá có chùa ở độ cao khoảng 64 mét, xuống bãi đá bảy màu, bãi rêu rồi ra biển">
+<path d="M0 300 L0 215 Q70 170 130 178 Q180 110 250 98 L345 98 Q400 112 430 170 Q470 226 560 246 L770 268 L770 300 Z" fill="#a99f8d"/>
+<path d="M0 300 L0 250 Q120 205 220 222 Q330 236 430 252 L560 262 L770 274 L770 300 Z" fill="#8c8270"/>
+<path d="M690 262 Q800 256 1000 260 L1000 300 L690 300 Z" fill="#1f6478"/>
+<path d="M700 262 q25 -8 50 0 t50 0 t50 0 t50 0 t50 0 t50 0" fill="none" stroke="#cfe3e6" stroke-width="3"/>
+<g fill="#7a3324"><path d="M252 74 Q297 62 342 74 L330 60 Q297 50 264 60 Z"/><path d="M270 54 Q297 46 324 54 L314 42 Q297 36 280 42 Z"/></g>
+<rect x="266" y="73" width="62" height="26" fill="#e9dcc0"/><rect x="288" y="80" width="18" height="19" fill="#53392b"/>
+<g><ellipse cx="470" cy="238" rx="13" ry="8" fill="#8a5a35"/><ellipse cx="497" cy="243" rx="12" ry="8" fill="#c99a2e"/><ellipse cx="523" cy="247" rx="13" ry="8" fill="#6f5377"/><ellipse cx="549" cy="250" rx="12" ry="7" fill="#4b88a0"/><ellipse cx="574" cy="253" rx="12" ry="7" fill="#f3f1ea"/><ellipse cx="598" cy="256" rx="11" ry="7" fill="#8a5a35"/></g>
+<g fill="#5c4f43"><path d="M625 262 q8 -32 30 -26 q20 6 22 30 Z"/><path d="M682 268 q6 -24 24 -20 q18 4 20 22 Z"/></g>
+<g fill="#5f9440"><path d="M631 245 q8 -14 24 -9 q14 4 18 14 q-20 -8 -42 -5 Z"/><path d="M686 256 q7 -11 20 -8 q12 3 16 11 q-18 -5 -36 -3 Z"/></g>
+<path d="M205 98 V300" stroke="#1d2b2c" stroke-width="1.5" stroke-dasharray="4 4"/><path d="M198 98 H250" stroke="#1d2b2c" stroke-width="1.5"/>
+<g font-family="Segoe UI,system-ui,Arial,sans-serif" font-size="17" fill="#1d2b2c">
+<text x="194" y="90" text-anchor="end">Khoảng 64 m</text><text x="356" y="72">Chùa Cổ Thạch, lập năm 1835</text><text x="478" y="212">Bãi đá bảy màu</text><text x="650" y="216">Bãi rêu</text><text x="860" y="238">Biển</text></g>
+<text x="0" y="323" font-family="Segoe UI,system-ui,Arial,sans-serif" font-size="14" fill="#53635f">Hình minh họa, không theo tỉ lệ.</text>
+</svg></div></header>
+
+<main class="khung">
+<section id="hientrang"><h2>Hiện trạng: đã có trang chủ đầu tiên</h2>
+<p class="dan">Kiểm tra ngày 25/12/2026.</p>
+<div class="bang"><table><tbody>
+<tr><th>Trang chủ</th><td><a href="index.html">index.html</a>, có ảnh trong <code>images/</code>. Mục Hình ảnh đang ẩn, chờ thêm ảnh.</td></tr>
+<tr><th>Địa chỉ web</th><td><a href="https://tunglittle2025.github.io/KDL-Co-Thach/">tunglittle2025.github.io/KDL-Co-Thach</a>, chạy sau khi push và bật GitHub Pages.</td></tr>
+<tr><th>Bản quyền ảnh</th><td>Cần xác nhận từng ảnh là của mình hoặc đã được phép dùng.</td></tr>
+<tr><th>Nội dung</th><td>Đã tổng hợp thông tin nền từ 11 nguồn. Còn thiếu thêm ảnh và thông tin từ người địa phương.</td></tr>
+</tbody></table></div></section>
+
+<section id="diem"><h2>Điểm tham quan</h2>
+<p class="dan">Những thông tin đã có nguồn. Đây là phần khung cho nội dung trang web.</p>
+<div class="diem">
+<div style="--mau:var(--dat)"><h3>Chùa Cổ Thạch (chùa Hang)</h3><p>Thiền sư Bảo Tạng lập năm 1835. Chính điện nằm trong hang đá tự nhiên. Còn giữ chuông và trống từ nửa đầu thế kỷ 19.</p></div>
+<div style="--mau:var(--vang)"><h3>Bãi đá bảy màu</h3><p>Dài khoảng 1 km, sỏi đá màu nâu, vàng, tím, xanh lam, trắng. Được ghi nhận kỷ lục Việt Nam về hình dạng và màu sắc.</p></div>
+<div style="--mau:var(--reu)"><h3>Mùa rêu xanh</h3><p>Mỗi năm một lần, rêu phủ xanh các khối đá. Đẹp nhất khoảng 5–6 giờ sáng, khi nước vừa rút.</p></div>
+<div style="--mau:var(--bien)"><h3>Biển Cổ Thạch</h3><p>Nước trong, có hải sản tươi. Sóng nhanh và mạnh nên trang web cần ghi chú an toàn khi tắm.</p></div>
+<div style="--mau:var(--tim)"><h3>Quanh vùng</h3><p>Đình Bình An, lăng Ông Nam Hải, vườn nho, vườn táo, Cù Lao Câu, Gành Son, mũi La Gàn.</p></div>
+</div></section>
+
+<section id="mauthuan"><h2>Chỗ các nguồn nói khác nhau</h2>
+<p class="dan">Dùng cách viết ở cột cuối cho đến khi bạn xác nhận được.</p>
+<div class="bang"><table><thead><tr><th>Vấn đề</th><th>Các nguồn nói</th><th>Viết trên web</th></tr></thead><tbody>
+<tr><th>Mùa rêu</th><td>Từ tháng Chạp; tháng 2–3 âm lịch; hoặc giữa tháng 3 dương lịch</td><td>Thường từ tháng 1 đến tháng 4, thay đổi theo năm</td></tr>
+<tr><th>Năm kỷ lục bãi đá</th><td>2007 hoặc 2011</td><td>Chưa ghi năm</td></tr>
+<tr><th>Diện tích chùa</th><td>Khoảng 2.000 m² hoặc hơn 4 ha cả khu đồi</td><td>Quần thể hang đá hơn 2.000 m²</td></tr>
+<tr><th>Tông phái</th><td>Lâm Tế hoặc Nam tông</td><td>Chưa ghi, hỏi nhà chùa</td></tr>
+<tr><th>Cách Phan Thiết</th><td>90, 95 hoặc 100 km</td><td>Khoảng 90–100 km</td></tr>
+</tbody></table></div></section>
+
+<section id="hoi"><h2>Cần bạn bổ sung</h2>
+<p class="dan">Người địa phương biết rõ hơn báo chí. Phần này sẽ làm trang web khác với các trang du lịch có sẵn.</p>
+<ul class="hoi">
+<li>Rêu những năm gần đây lên và tan khi nào</li><li>Giá vé, giờ mở cửa, phí gửi xe</li><li>Ngày lễ của chùa, đình và lăng</li><li>Tên các hang, năm trên bằng di tích</li><li>Tên núi, đồi và điểm ngắm bình minh</li><li>Món đặc sản và quán quen</li><li>Quy định về nhặt sỏi mang về</li><li>Vị trí từng điểm trên Google Maps</li><li>Ảnh tự chụp</li><li>Chuyện kể của gia đình, làng xóm</li>
+</ul>
+<p class="chuy"><strong>Dịp chụp rêu gần nhất:</strong> theo VietnamPlus, rêu lên từ đầu tháng Chạp và đẹp nhất giữa tháng Chạp. Năm nay là khoảng 8/1/2027 và 22/1/2027. Hỏi người ở gần biển trước khi đi.</p></section>
+
+<section id="web"><h2>Website dự kiến</h2>
+<p class="dan">Đây là đề xuất, chưa chốt. HTML, CSS và JavaScript thuần, đặt miễn phí trên GitHub Pages.</p>
+<div class="bang"><table><thead><tr><th>Trang</th><th>File</th><th>Nội dung chính</th></tr></thead><tbody>
+<tr><th>Trang chủ</th><td><code>index.html</code></td><td>Giới thiệu chung, ô tìm kiếm, lối vào các trang</td></tr>
+<tr><th>Chùa Cổ Thạch</th><td><code>chua-co-thach.html</code></td><td>Lịch sử, các hang, lưu ý khi viếng chùa</td></tr>
+<tr><th>Bãi đá và biển</th><td><code>bai-da-bay-mau.html</code></td><td>Bãi đá, tắm biển, an toàn</td></tr>
+<tr><th>Mùa rêu</th><td><code>mua-reu.html</code></td><td>Thời điểm, giờ ngắm, mẹo chụp ảnh</td></tr>
+<tr><th>Điểm lân cận</th><td><code>diem-lan-can.html</code></td><td>Cù Lao Câu, đình, lăng, vườn nho</td></tr>
+<tr><th>Cẩm nang</th><td><code>cam-nang.html</code></td><td>Đường đi, ăn, ở, thời tiết</td></tr>
+<tr><th>Tiếng Anh</th><td><code>en/</code></td><td>Bản dịch của các trang trên</td></tr>
+</tbody></table></div>
+<p><strong>Tìm kiếm:</strong> gõ không dấu vẫn ra kết quả, ví dụ "chua hang" ra "Chùa Hang". Mỗi trang có thông tin SEO để Google tìm thấy bằng cả tên mới Lâm Đồng và tên cũ Bình Thuận.</p>
+<p><strong>Tên file:</strong> chữ thường, không dấu, nối bằng gạch ngang. Đường dẫn luôn là tương đối, không bắt đầu bằng <code>/</code>.</p></section>
+
+<section id="lotrinh"><h2>Lộ trình</h2>
+<ol class="buoc">
+<li><div><h3>Nền tảng</h3>Tài liệu dự án đã xong. Còn lại: nối folder với GitHub.</div></li>
+<li><div><h3>Nội dung</h3>Bổ sung thông tin địa phương, gom ảnh.</div></li>
+<li><div><h3>Bản đầu tiên</h3>Trang chủ, chùa, bãi đá bằng tiếng Việt, đưa lên GitHub Pages.</div></li>
+<li><div><h3>Mở rộng</h3>Mùa rêu, cẩm nang, điểm lân cận, tìm kiếm trong trang.</div></li>
+<li><div><h3>Ra thế giới</h3>Bản tiếng Anh, SEO, Google Search Console.</div></li>
+</ol></section>
+
+<section id="git"><h2>Nối folder với GitHub</h2>
+<p class="dan">Làm một lần, trong terminal mở tại folder dự án. Cần cài Git trước.</p>
+<pre>git init -b main
+git remote add origin https://github.com/TungLittle2025/KDL-Co-Thach.git
+git add .
+git commit -m "Thêm knowledge base và summary"
+git push -u origin main</pre></section>
+</main>
+<footer><div class="khung">Cập nhật 25/12/2026. Khi sửa <code>KNOWLEDGE_BASE.md</code>, nhớ cập nhật cả trang này. <a href="https://github.com/TungLittle2025/KDL-Co-Thach">Repo trên GitHub</a></div></footer>
+</body>
+</html>
