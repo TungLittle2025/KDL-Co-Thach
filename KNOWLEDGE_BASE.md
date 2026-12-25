@@ -28,6 +28,11 @@
 - Ảnh gốc ở `images_/` chỉ giữ trên máy, không đưa lên GitHub (xem `.gitignore`).
 - `bai_reu_1_images.jfif` có logo Saigon Star Travel nên **không dùng**. Các ảnh còn lại cần xác nhận là ảnh của mình hoặc đã được phép dùng.
 - Mục "Hình ảnh" trong `index.html` đang ẩn, chờ thêm ảnh.
+- Có trang nhà trọ (`nha-tro.html`), trang bài viết (`bai-viet.html`) và bản tiếng Anh trong `en/`. Sửa nội dung thì sửa cả hai bản.
+- Ảnh nhà trọ: chép vào `images/nha-tro/` đúng tên trong `ten-anh.txt` là tự hiện. Ảnh bài viết: `images/bai-viet/`.
+- Bài viết: mỗi bài là một khối `<article class="post" data-date="...">`, chỉ hiện khi đến ngày. Đã viết sẵn đến 31/12/2026.
+- Ba nhà trọ của gia đình, đều ở đường Võ Thị Sáu: Khải Hoàn 0983 065 012, Song Én 0909 816 131, Thanh Tùng 0968 856 047 (30 phòng). Gia đình xác nhận Khải Hoàn có bán cơm sườn, lẩu canh chua, cá kho tộ, mực xào. Khách sạn Thanh Tùng ở Cần Thơ và Quy Nhơn là nơi khác, không lấy nhầm thông tin.
+- Hải đăng Mũi La Gàn hoạt động từ 10/2026, tháp cao 46,5 m, tầm nhìn 20,8 hải lý.
 
 ---
 
@@ -261,5 +266,6 @@ Lưu ý: repo công khai nghĩa là ai cũng đọc được mọi file, kể c�
 
 | Ngày | Nội dung |
 |---|---|
+| 25/12/2026 | Thêm bản tiếng Anh, trang nhà trọ, trang bài viết mỗi ngày, `sitemap.xml`. |
 | 25/12/2026 | Thêm `index.html`: gắn ảnh, đổi địa chỉ mới, bỏ chỗ ghi tạm và chữ "Nam tông" chưa kiểm chứng. |
 | 25/12/2026 | Tạo file. Ghi nhận repo trống, tổng hợp thông tin ban đầu, đề xuất cấu trúc website. |

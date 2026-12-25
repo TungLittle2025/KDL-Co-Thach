@@ -1,0 +1,4 @@
+Chep anh vao day dung ten, trang web se tu hien:
+khai-hoan-1.jpg  khai-hoan-2.jpg  khai-hoan-3.jpg
+song-en-1.jpg    song-en-2.jpg    song-en-3.jpg
+thanh-tung-1.jpg thanh-tung-2.jpg thanh-tung-3.jpg
